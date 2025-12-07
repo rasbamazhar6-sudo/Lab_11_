@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+.vscode/
+
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+
+# Rider/IDE caches
+.idea/
+
+# Binaries / compiled outputs
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# Database
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# Others
+*.db
